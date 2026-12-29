@@ -33,7 +33,7 @@ nav a{text-decoration:none;color:var(--sand)}
 .quotes li{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.6rem;font-style:italic;color:var(--salbei);text-align:center}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:2em}
 .foto{margin:0 auto 2.5em;max-width:420px}
-.hero .foto{margin:2.5em auto 0;max-width:640px}
+.hero .foto{margin:2.5em auto 0;max-width:420px}
 .foto.wide{margin-top:2.5em}
 .portrait{width:100%;height:auto;display:block;border-radius:6px;margin:0 0 1em;border:1px solid rgba(156,122,75,.5)}
 .cover{display:block;width:100%;max-width:360px;height:auto;margin:0 auto 1.5em;border-radius:6px}
@@ -42,4 +42,9 @@ nav a{text-decoration:none;color:var(--sand)}
 .card{border:1px solid rgba(156,122,75,.5);border-radius:6px;padding:24px}
 .card h3{color:var(--bronze)}
 footer{text-align:center;padding:40px 5vw;border-top:1px solid rgba(231,218,198,.15);font-size:.9rem}
+.plan{width:100%;max-width:860px;border-collapse:collapse;margin:2em auto}
+.plan th,.plan td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(156,122,75,.4);vertical-align:top}
+.plan th{color:var(--bronze);font-weight:600}
+.plan td:first-child{color:var(--bronze);width:70px}
+.band>.plan{max-width:860px}
 @media(max-width:700px){.two{grid-template-columns:1fr}}
